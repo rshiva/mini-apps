@@ -517,7 +517,7 @@ const MODS={
   golang:M('Go','Languages',()=>'1.23',{sym:'\ue627 ',fmt:VER}),
   rust:M('Rust','Languages',()=>'1.80',{sym:'\ue7a8 ',fmt:VER}),
   java:M('Java','Languages',()=>'17',{sym:'\ue738 ',fmt:VER}),
-  ruby:M('Ruby','Languages',()=>'3.3.4',{sym:'\ue791 ',fmt:VER}),
+  ruby:M('Ruby','Languages',()=>'3.3.4',{sym:'\ue791 ',fmt:VER,extra:'detect_variables = []'}),
   php:M('PHP','Languages',()=>'8.3',{sym:'\ue608 ',fmt:VER}),
   c:M('C','Languages',()=>'clang 17',{sym:'\ue61e ',fmt:VER}),
   kotlin:M('Kotlin','Languages',()=>'2.0',{sym:'\ue634 ',fmt:VER}),
@@ -540,7 +540,7 @@ const MODS={
   conda:M('Conda env','Tools & environments',()=>'base',{sym:'\ue715 ',fmt:'[ $symbol$environment ](§)',v:'$environment'}),
   nix_shell:M('Nix shell','Tools & environments',()=>'pure',{sym:'\ue843 ',fmt:'[ $symbol$state( \\($name\\)) ](§)',v:'$state'}),
 
-  kubernetes:M('Kubernetes','Cloud & containers',()=>'kind-dev (default)',{sym:'\u{f10fe} ',fmt:'[ $symbol$context( \\($namespace\\)) ](§)',extra:'disabled = false',v:'$context'}),
+  kubernetes:M('Kubernetes','Cloud & containers',()=>'kind-dev (default)',{sym:'\u{f10fe} ',fmt:'[ $symbol$context( \\($namespace\\)) ](§)',extra:'disabled = false\ndetect_files = ["kustomization.yaml", "skaffold.yaml", "Chart.yaml", "helmfile.yaml", "Tiltfile"]\ndetect_folders = ["k8s", "kubernetes", "manifests", "charts", "helm"]',v:'$context'}),
   docker_context:M('Docker','Cloud & containers',()=>'desktop-linux',{sym:'\uf308 ',fmt:'[ $symbol$context ](§)',v:'$context'}),
   aws:M('AWS','Cloud & containers',()=>'demo (us-west-2)',{sym:'\ue7ad ',fmt:'[ $symbol$profile( \\($region\\)) ](§)',v:'$profile'}),
   gcloud:M('Google Cloud','Cloud & containers',()=>'dev@example.com',{sym:'\u{f11f6} ',fmt:'[ $symbol$account(@$domain)( \\($region\\)) ](§)',v:'$account'}),
@@ -627,15 +627,18 @@ function timeSample(){
   return `${String(h).padStart(2,'0')}:${m}`;
 }
 /* Starship shows a language or tool module only when the current folder contains that kind of project.
-   Each project type lists the modules it would switch on. */
+   Kubernetes is exported with detect_files/detect_folders and docker_context only shows beside a Dockerfile or
+   compose file, so both behave the same way. AWS, Google Cloud, Azure and OpenStack follow the active
+   profile, not the folder, so they stay always-on. Each project type lists the modules it would switch on. */
 const PROJECTS=[
   ['python','Python',['python','package','conda']],['nodejs','Node.js',['nodejs','package']],['golang','Go',['golang']],
   ['rust','Rust',['rust','package']],['java','Java',['java','gradle']],['kotlin','Kotlin',['kotlin','gradle']],
   ['ruby','Ruby',['ruby']],['php','PHP',['php']],['c','C / C++',['c','cmake']],['swift','Swift',['swift']],
   ['dotnet','.NET',['dotnet']],['deno','Deno',['deno']],['bun','Bun',['bun','package']],['lua','Lua',['lua']],
   ['zig','Zig',['zig']],['elixir','Elixir',['elixir']],['scala','Scala',['scala']],['dart','Dart',['dart','package']],
-  ['haskell','Haskell',['haskell']],['terraform','Terraform',['terraform']],['helm','Helm chart',['helm']],
-  ['pulumi','Pulumi',['pulumi']],['nix','Nix shell',['nix_shell']]
+  ['haskell','Haskell',['haskell']],['terraform','Terraform',['terraform']],['helm','Helm chart',['helm','kubernetes']],
+  ['pulumi','Pulumi',['pulumi']],['nix','Nix shell',['nix_shell']],
+  ['k8s','Kubernetes',['kubernetes']],['docker','Docker',['docker_context']]
 ];
 const PROJ_MODS=new Set(PROJECTS.flatMap(p=>p[2]));
 /* Only offer project types the layout can actually react to. */
