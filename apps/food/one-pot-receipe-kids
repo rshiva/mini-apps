@@ -1,0 +1,1336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Toddler One-Pot Rice Cooker Recipes</title>
+
+    <!-- PWA & iOS Home Screen Meta Tags -->
+    <meta name="theme-color" content="#4A6B5D">
+    <meta name="description" content="22 toddler-friendly Indian & Japanese one-pot recipes for the Aroma ARC-802CUBL 4-cup rice cooker.">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="Toddler Bowls">
+
+    <!-- Inline SVG App Icon for iOS Home Screen (apple-touch-icon) -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Crect width='180' height='180' rx='40' fill='%234A6B5D'/%3E%3Ccircle cx='90' cy='90' r='64' fill='%23FAF7F2'/%3E%3Cpath d='M42 88 C42 124, 64 134, 90 134 C116 134, 138 124, 138 88 Z' fill='%23C86D51'/%3E%3Cellipse cx='90' cy='88' rx='48' ry='20' fill='%23FFFFFF' stroke='%23E6DDD0' stroke-width='3'/%3E%3Ccircle cx='78' cy='86' r='6' fill='%23E9B949'/%3E%3Ccircle cx='96' cy='84' r='5' fill='%235E8C61'/%3E%3Ccircle cx='88' cy='92' r='5' fill='%23E07A5F'/%3E%3Cpath d='M75 56 Q78 46 75 38 M90 52 Q94 42 90 34 M105 56 Q108 46 105 38' stroke='%234A6B5D' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Fraunces -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Fraunces', 'Georgia', 'serif'],
+                    },
+                    colors: {
+                        cream: '#FAF7F2',
+                        cardBg: '#FFFFFF',
+                        sage: {
+                            50: '#F1F5F3',
+                            100: '#E0EAE5',
+                            600: '#4A6B5D',
+                            700: '#3B564A',
+                        },
+                        terracotta: {
+                            50: '#FDF3F0',
+                            100: '#F9E2DA',
+                            500: '#C86D51',
+                            600: '#B0593E',
+                        },
+                        warmDark: '#2C2621',
+                        warmMuted: '#6E6259',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #2C2621;
+            -webkit-tap-highlight-color: transparent;
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+        .ing-checkbox:checked + span {
+            text-decoration: line-through;
+            color: #9A8F86;
+        }
+        @keyframes modalFadeIn {
+            from { opacity: 0; transform: scale(0.97) translateY(8px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .modal-animate {
+            animation: modalFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Header Section -->
+    <header class="bg-white/95 backdrop-blur-md border-b border-stone-200/80 sticky top-0 z-30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 sm:py-4">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+                <div>
+                    <div class="flex flex-wrap items-center gap-2 mb-1">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-sage-100 text-sage-700">
+                            Aroma ARC-802CUBL
+                        </span>
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-terracotta-100 text-terracotta-600">
+                            Ages 3–4
+                        </span>
+                        <span id="pwaStatusBadge" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-stone-100 text-stone-600">
+                            <span class="w-1.5 h-1.5 rounded-full bg-sage-600"></span>
+                            Offline Ready
+                        </span>
+                    </div>
+                    <h1 class="font-serif text-xl sm:text-3xl font-bold text-warmDark tracking-tight">
+                        Toddler One-Pot Rice Cooker Recipes
+                    </h1>
+                    <p class="text-xs sm:text-sm text-warmMuted mt-0.5">
+                        22 mild, low-sodium Indian &amp; Japanese meals tailored for the 4-cup (cooked) ceramic-coated pot &amp; steam tray.
+                    </p>
+                </div>
+
+                <!-- Header Action Buttons -->
+                <div class="flex flex-wrap items-center gap-2 self-start md:self-center">
+                    <button id="openInstallBtn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-terracotta-500 hover:bg-terracotta-600 text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                        <span>Install on Phone</span>
+                    </button>
+                    <button id="toggleCareBtn" type="button"
+                        class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-sage-50 hover:bg-sage-100 text-sage-700 border border-sage-100 text-xs sm:text-sm font-semibold transition-colors">
+                        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                        <span>Pot Care</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Collapsible Quick Care & Capacity Banner -->
+    <section id="careBanner" class="bg-sage-50 border-b border-sage-100/80 transition-all">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+                <div class="flex items-start gap-3 bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+                    <div class="w-9 h-9 rounded-xl bg-terracotta-100 text-terracotta-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-warmDark">½ to ¾ Cup Grain Limit</h3>
+                        <p class="text-xs text-warmMuted mt-0.5 leading-relaxed">Stick to ½–¾ cup uncooked grains with liquids to prevent starchy dals or porridge from bubbling out the steam vent.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+                    <div class="w-9 h-9 rounded-xl bg-sage-100 text-sage-700 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-warmDark">Protect Ceramic Coating</h3>
+                        <p class="text-xs text-warmMuted mt-0.5 leading-relaxed">Use only the included plastic spatula, wood, or silicone spoons. Soak 10 min in warm water before wiping clean—never scrub.</p>
+                    </div>
+                </div>
+                <div class="flex items-start gap-3 bg-white/90 rounded-2xl p-3.5 border border-sage-100">
+                    <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-warmDark">Toddler Safety Checks</h3>
+                        <p class="text-xs text-warmMuted mt-0.5 leading-relaxed">Always halve edamame, check fish thoroughly for pin bones, and ensure poultry reaches 165°F before serving.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-8">
+
+        <!-- Filter Bar -->
+        <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-sm border border-stone-200/70 mb-6 sm:mb-8">
+            <div class="flex flex-col lg:flex-row lg:items-center gap-3.5">
+                <!-- Search Input -->
+                <div class="relative flex-1">
+                    <svg class="w-5 h-5 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0z"/>
+                    </svg>
+                    <input id="searchInput" type="text" placeholder="Search recipes or ingredients (e.g., salmon, dal, sweet potato)..."
+                        class="w-full pl-11 pr-10 py-2.5 rounded-xl bg-cream/70 border border-stone-200 text-sm text-warmDark placeholder:text-stone-400 focus:outline-none focus:ring-2 focus:ring-sage-600/30 focus:border-sage-600 transition">
+                    <button id="clearSearchBtn" type="button" aria-label="Clear search"
+                        class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-stone-400 hover:text-warmDark p-1">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Cuisine & Diet Filter Pills -->
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <div class="flex items-center gap-1 bg-cream rounded-xl p-1 border border-stone-200/70" role="group" aria-label="Cuisine filter">
+                        <button type="button" data-cuisine="All" class="cuisine-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-warmDark shadow-sm">All</button>
+                        <button type="button" data-cuisine="Indian" class="cuisine-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-warmMuted hover:text-warmDark transition-all">Indian</button>
+                        <button type="button" data-cuisine="Japanese" class="cuisine-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-warmMuted hover:text-warmDark transition-all">Japanese</button>
+                    </div>
+
+                    <div class="flex items-center gap-1 bg-cream rounded-xl p-1 border border-stone-200/70" role="group" aria-label="Diet filter">
+                        <button type="button" data-diet="All" class="diet-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition-all bg-white text-warmDark shadow-sm">All</button>
+                        <button type="button" data-diet="Vegetarian" class="diet-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-warmMuted hover:text-warmDark transition-all">Veg</button>
+                        <button type="button" data-diet="Non-Vegetarian" class="diet-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-warmMuted hover:text-warmDark transition-all">Non-Veg</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between mt-3 pt-3 border-t border-stone-100 text-xs text-warmMuted">
+                <span id="resultsCount">Showing 22 of 22 recipes</span>
+                <button id="resetFiltersBtn" type="button" class="hidden text-terracotta-600 font-semibold hover:underline">Reset filters</button>
+            </div>
+        </div>
+
+        <!-- Recipe Card Grid -->
+        <div id="recipeGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <!-- Rendered by JS -->
+        </div>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="hidden text-center py-16 px-4 bg-white rounded-3xl border border-stone-200/70">
+            <div class="w-16 h-16 mx-auto mb-4 rounded-2xl bg-cream flex items-center justify-center text-3xl">🍚</div>
+            <h3 class="font-serif text-xl font-bold text-warmDark mb-1">No matching recipes found</h3>
+            <p class="text-sm text-warmMuted mb-5">Try clearing your search or switching cuisine/diet filters.</p>
+            <button id="emptyResetBtn" type="button" class="px-5 py-2.5 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold transition">
+                Show All 22 Recipes
+            </button>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-t border-stone-200/80 bg-white/70 py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-warmMuted">
+            <p>Tailored for the <strong>Aroma ARC-802CUBL</strong> 4-cup (cooked) / 2-cup (uncooked) rice cooker.</p>
+            <p>100% self-contained offline PWA • Always check food temperature before serving.</p>
+        </div>
+    </footer>
+
+    <!-- Recipe Detail Modal -->
+    <div id="recipeModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-stone-900/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div id="modalContent" class="modal-animate bg-white w-full max-w-2xl max-h-[90vh] rounded-3xl shadow-2xl overflow-hidden flex flex-col">
+            <div id="modalHeaderArt" class="relative h-48 sm:h-56 w-full shrink-0 bg-cream">
+                <button id="closeModalBtn" type="button" aria-label="Close recipe details"
+                    class="absolute top-3.5 right-3.5 z-10 w-10 h-10 rounded-full bg-white/95 hover:bg-white text-warmDark shadow-md flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+                <div id="modalBadges" class="absolute bottom-3.5 left-4 z-10 flex flex-wrap items-center gap-2"></div>
+            </div>
+
+            <div class="overflow-y-auto p-5 sm:p-7 space-y-6">
+                <div>
+                    <h2 id="modalTitle" class="font-serif text-2xl sm:text-3xl font-bold text-warmDark leading-tight"></h2>
+                    <p id="modalSummary" class="text-sm text-warmMuted mt-1.5"></p>
+                </div>
+
+                <div class="flex items-start gap-3 p-3.5 rounded-2xl bg-terracotta-50 border border-terracotta-100">
+                    <span class="text-lg leading-none mt-0.5">🛡️</span>
+                    <div>
+                        <h4 class="text-xs font-bold uppercase tracking-wider text-terracotta-600">Toddler Safety Note</h4>
+                        <p id="modalSafetyText" class="text-sm text-warmDark mt-0.5 leading-snug"></p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <h3 class="font-serif text-lg font-bold text-warmDark">Ingredients</h3>
+                        <span id="ingProgress" class="text-xs font-medium text-sage-700 bg-sage-50 px-2.5 py-1 rounded-full">0 checked</span>
+                    </div>
+                    <ul id="modalIngredients" class="space-y-2"></ul>
+                </div>
+
+                <div>
+                    <h3 class="font-serif text-lg font-bold text-warmDark mb-2.5">Cook &amp; Warm Instructions</h3>
+                    <div class="p-4 rounded-2xl bg-cream border border-stone-200/70">
+                        <p id="modalInstructions" class="text-sm sm:text-base text-warmDark leading-relaxed"></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="px-5 sm:px-7 py-3.5 bg-cream/70 border-t border-stone-200/70 flex items-center justify-between shrink-0">
+                <button id="uncheckAllBtn" type="button" class="text-xs font-semibold text-warmMuted hover:text-warmDark transition">
+                    Reset checklist
+                </button>
+                <button id="modalDoneBtn" type="button" class="px-5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold transition">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Install on Phone / PWA Guide Modal -->
+    <div id="installModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 bg-stone-900/55 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="installModalTitle">
+        <div class="modal-animate bg-white w-full max-w-lg max-h-[90vh] rounded-3xl shadow-2xl overflow-hidden flex flex-col">
+            <div class="px-5 sm:px-6 py-4 bg-sage-600 text-white flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-wider font-semibold text-sage-100">Offline PWA App</span>
+                    <h2 id="installModalTitle" class="font-serif text-xl font-bold">Open on iPhone &amp; Android</h2>
+                </div>
+                <button id="closeInstallBtn" type="button" aria-label="Close install guide"
+                    class="w-9 h-9 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="overflow-y-auto p-5 sm:p-6 space-y-5 text-sm text-warmDark">
+                <!-- Method 1: iPhone Safari -->
+                <div class="p-4 rounded-2xl bg-cream border border-stone-200/80 space-y-2">
+                    <div class="flex items-center gap-2 font-bold text-warmDark">
+                        <span class="w-6 h-6 rounded-full bg-sage-600 text-white text-xs flex items-center justify-center">1</span>
+                        <span>iPhone / iPad (Safari — Add to Home Screen)</span>
+                    </div>
+                    <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-warmMuted pl-1 leading-relaxed">
+                        <li>Open this page in <strong>Safari</strong> on your iPhone (or host this single <code class="px-1.5 py-0.5 rounded bg-white border text-warmDark">index.html</code> file free on GitHub Pages, Netlify Drop, or Vercel).</li>
+                        <li>Tap the <strong>Share</strong> icon <span class="inline-block px-1.5 py-0.5 rounded bg-white border text-xs font-semibold text-warmDark">⍐</span> at the bottom of Safari.</li>
+                        <li>Scroll down and tap <strong>"Add to Home Screen"</strong>, then tap <strong>Add</strong>.</li>
+                        <li>Launch <strong>Toddler Bowls</strong> from your Home Screen—it opens full-screen like a native app without browser bars!</li>
+                    </ol>
+                </div>
+
+                <!-- Method 2: Android Chrome -->
+                <div class="p-4 rounded-2xl bg-cream border border-stone-200/80 space-y-2">
+                    <div class="flex items-center gap-2 font-bold text-warmDark">
+                        <span class="w-6 h-6 rounded-full bg-terracotta-500 text-white text-xs flex items-center justify-center">2</span>
+                        <span>Android (Chrome — Install App)</span>
+                    </div>
+                    <ol class="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-warmMuted pl-1 leading-relaxed">
+                        <li>Open this page in <strong>Chrome</strong>.</li>
+                        <li>Tap the <strong>⋮ menu</strong> in the top-right corner and select <strong>"Install app"</strong> or <strong>"Add to Home screen"</strong>.</li>
+                    </ol>
+                </div>
+
+                <!-- Method 3: Direct Standalone HTML File -->
+                <div class="p-4 rounded-2xl bg-sage-50 border border-sage-100 space-y-2.5">
+                    <div class="flex items-center justify-between gap-2">
+                        <div>
+                            <h3 class="font-bold text-warmDark text-sm">Save Offline Standalone File</h3>
+                            <p class="text-xs text-warmMuted mt-0.5">Download this single self-contained HTML file to AirDrop or save to iCloud Files / Google Drive.</p>
+                        </div>
+                        <button id="downloadHtmlBtn" type="button"
+                            class="shrink-0 px-3.5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-xs font-semibold shadow-sm transition">
+                            Download .html
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="px-5 sm:px-6 py-3.5 bg-cream/70 border-t border-stone-200/70 flex justify-end">
+                <button id="doneInstallBtn" type="button" class="px-5 py-2 rounded-xl bg-sage-600 hover:bg-sage-700 text-white text-sm font-semibold transition">
+                    Got it
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Complete dataset of all 22 toddler-friendly recipes tailored to the Aroma ARC-802CUBL
+        const recipes = [
+            // --- Indian Vegetarian (6) ---
+            {
+                id: 1,
+                title: "Moong Dal & Carrot Khichdi",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Soft, comforting yellow lentil and rice porridge with sweet grated carrot and mild cumin.",
+                usesSteamTray: false,
+                art: { bg1: "#F6D365", bg2: "#FDA085", bowl: "#4A6B5D", base: "#F4C95D", style: "khichdi" },
+                ingredients: [
+                    "½ cup short-grain rice",
+                    "¼ cup split yellow moong dal (rinsed and soaked 15 min)",
+                    "¼ cup finely grated carrot",
+                    "Pinch of turmeric",
+                    "¼ tsp cumin powder",
+                    "½ tsp ghee",
+                    "2 ¼ cups water"
+                ],
+                instructions: "Add everything to the pot, stir gently, and press Cook. Once it clicks to Warm, let it rest covered for 10 minutes before mashing lightly with the plastic spatula.",
+                safetyNote: "Use a plastic or silicone spatula to mash gently inside the ceramic pot. Test temperature before serving—khichdi holds heat well."
+            },
+            {
+                id: 2,
+                title: "Sweet Potato & Green Pea Pulao",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Fragrant basmati rice dotted with fork-tender sweet potato cubes and sweet green peas.",
+                usesSteamTray: false,
+                art: { bg1: "#F3A683", bg2: "#F7D794", bowl: "#C86D51", base: "#FAF3E3", style: "sweet-potato-pea" },
+                ingredients: [
+                    "¾ cup basmati rice (rinsed)",
+                    "⅓ cup tiny diced sweet potato",
+                    "¼ cup green peas",
+                    "1 green cardamom pod (crushed, remove before serving)",
+                    "½ tsp ghee",
+                    "1 ½ cups water"
+                ],
+                instructions: "Combine all ingredients, press Cook, and let steam on Warm for 10 minutes so the sweet potatoes turn fork-tender.",
+                safetyNote: "Remove the whole crushed cardamom pod before serving to your toddler."
+            },
+            {
+                id: 3,
+                title: "Spinach (Palak) & Paneer Rice",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Mild, iron-rich rice with wilted baby spinach and soft crumbled paneer.",
+                usesSteamTray: false,
+                art: { bg1: "#88B09A", bg2: "#D8E8DF", bowl: "#3B564A", base: "#DCE8D8", style: "palak-paneer" },
+                ingredients: [
+                    "¾ cup rice",
+                    "½ cup finely chopped baby spinach",
+                    "⅓ cup crumbled soft paneer",
+                    "Pinch of mild garam masala",
+                    "½ tsp ghee",
+                    "1 ½ cups water"
+                ],
+                instructions: "Cook rice, water, ghee, and spice first. As soon as it switches to Warm, fold in the chopped spinach and paneer, close the lid, and let the residual heat wilt the spinach for 5–7 minutes.",
+                safetyNote: "Crumble the paneer into small, soft bite-sized pieces so it mixes easily with the rice."
+            },
+            {
+                id: 4,
+                title: "Beetroot & Mild Coconut Milk Rice",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Vibrant pink rice sweetened naturally by grated beetroot and creamy coconut milk.",
+                usesSteamTray: false,
+                art: { bg1: "#E77F9B", bg2: "#F8C8D4", bowl: "#8E3552", base: "#E97897", style: "beetroot" },
+                ingredients: [
+                    "¾ cup rice",
+                    "¼ cup finely grated beetroot",
+                    "½ cup light coconut milk",
+                    "1 cup water",
+                    "Pinch of cumin powder",
+                    "½ tsp coconut oil"
+                ],
+                instructions: "Mix everything in the pot and press Cook. The coconut milk adds healthy fats and natural sweetness toddlers usually love.",
+                safetyNote: "Grate the beetroot finely so it cooks completely soft and blends seamlessly into the rice."
+            },
+            {
+                id: 5,
+                title: "Creamy Tomato & Oats Pongal",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Savory, spoonable oat and moong dal porridge with soft ripe tomato.",
+                usesSteamTray: false,
+                art: { bg1: "#E88B6E", bg2: "#F5D0A9", bowl: "#B0593E", base: "#F2C69B", style: "tomato-oats" },
+                ingredients: [
+                    "½ cup rolled oats",
+                    "¼ cup yellow moong dal (soaked 15 min)",
+                    "1 small ripe tomato (peeled and finely chopped)",
+                    "½ tsp ghee",
+                    "Pinch of turmeric and black pepper",
+                    "2 cups water"
+                ],
+                instructions: "Stir ingredients together and press Cook. Watch the steam vent near the end and switch to Warm once thickened into a soft porridge.",
+                safetyNote: "Watch the steam vent closely during the last few minutes, as oats can foam if left boiling too long."
+            },
+            {
+                id: 6,
+                title: "Pumpkin & Lentil Daliya (Broken Wheat)",
+                cuisine: "Indian",
+                diet: "Vegetarian",
+                summary: "Creamy broken wheat cooked with red lentils and naturally sweet pumpkin.",
+                usesSteamTray: false,
+                art: { bg1: "#E69D5C", bg2: "#F7D9B4", bowl: "#8C583A", base: "#EAB676", style: "pumpkin-daliya" },
+                ingredients: [
+                    "½ cup fine bulgur/daliya",
+                    "2 tbsp red masoor dal (rinsed)",
+                    "⅓ cup peeled diced pumpkin or butternut squash",
+                    "½ tsp ghee",
+                    "Pinch of mild cinnamon or cumin",
+                    "2 cups water"
+                ],
+                instructions: "Add all ingredients, press Cook, and rest 10 minutes on Warm until creamy.",
+                safetyNote: "Peel the pumpkin completely and dice small so every piece turns soft enough to mash with a spoon."
+            },
+
+            // --- Indian Non-Vegetarian (5) ---
+            {
+                id: 7,
+                title: "Mild Chicken Keema & Pea Rice",
+                cuisine: "Indian",
+                diet: "Non-Vegetarian",
+                summary: "Protein-packed basmati rice with tender minced chicken, peas, and warm mild spices.",
+                usesSteamTray: false,
+                art: { bg1: "#D9AE8E", bg2: "#B8D0B8", bowl: "#6E4E3A", base: "#F6EFE2", style: "keema-pea" },
+                ingredients: [
+                    "¾ cup basmati rice",
+                    "⅓ cup raw ground chicken (broken up well in the liquid)",
+                    "¼ cup peas",
+                    "Pinch of turmeric and coriander powder",
+                    "½ tsp ghee",
+                    "1 ¾ cups low-sodium chicken broth or water"
+                ],
+                instructions: "Whisk the ground chicken into the broth first so it doesn't clump into one large patty, add remaining ingredients, and press Cook. Ensure chicken reaches 165°F.",
+                safetyNote: "Verify that the ground chicken is fully cooked through and reaches an internal temperature of 165°F."
+            },
+            {
+                id: 8,
+                title: "Coconut Turmeric Cod & Rice",
+                cuisine: "Indian",
+                diet: "Non-Vegetarian",
+                summary: "Golden, flaky white fish gently steamed over coconut-scented turmeric rice.",
+                usesSteamTray: false,
+                art: { bg1: "#F4D06F", bg2: "#FFF3B0", bowl: "#4A6B5D", base: "#F5D77F", style: "turmeric-cod" },
+                ingredients: [
+                    "¾ cup rice",
+                    "1 ½ cups water",
+                    "1 small skinless boneless cod or tilapia fillet (cut into bite-size chunks, checked carefully for pin bones)",
+                    "2 tbsp coconut milk",
+                    "Pinch of turmeric"
+                ],
+                instructions: "Start the rice and water on Cook. After about 10–12 minutes (when water is mostly absorbed), lay the fish pieces and coconut milk on top, close the lid, and let it finish cooking and resting on Warm.",
+                safetyNote: "Double-check every piece of cod or tilapia with your fingers for hidden pin bones before cooking."
+            },
+            {
+                id: 9,
+                title: "Egg Bhurji Steam-Bowl & Rice",
+                cuisine: "Indian",
+                diet: "Non-Vegetarian",
+                summary: "Fluffy rice cooked below while soft spiced egg bhurji steams above in the tray.",
+                usesSteamTray: true,
+                art: { bg1: "#F5C663", bg2: "#E88D72", bowl: "#C86D51", base: "#FAF6EE", style: "egg-bhurji" },
+                ingredients: [
+                    "¾ cup rice",
+                    "1 ½ cups water",
+                    "2 beaten eggs mixed with 1 tbsp milk, finely diced tomato, and a pinch of turmeric (in a small heatproof silicone/ceramic bowl placed inside the pop-up steam tray)"
+                ],
+                instructions: "Put rice and water in the main pot and place the egg mixture in the steamer tray on top. Press Cook—both cook together in one cycle.",
+                safetyNote: "Use oven mitts when lifting the hot steam tray, and ensure the eggs are fully set before serving."
+            },
+            {
+                id: 10,
+                title: "Shredded Chicken & Carrot Dal Soup-Rice",
+                cuisine: "Indian",
+                diet: "Non-Vegetarian",
+                summary: "Soft, stew-like red lentil and rice comfort bowl with tender shredded chicken.",
+                usesSteamTray: false,
+                art: { bg1: "#F0B67F", bg2: "#F6D7B0", bowl: "#B0593E", base: "#F4C28E", style: "chicken-dal" },
+                ingredients: [
+                    "½ cup rice",
+                    "2 tbsp red masoor dal",
+                    "½ cup finely shredded raw chicken breast",
+                    "¼ cup grated carrot",
+                    "2 cups low-sodium chicken broth",
+                    "½ tsp olive oil or ghee"
+                ],
+                instructions: "Combine all ingredients and press Cook for a soft, nutrient-dense stew-like meal.",
+                safetyNote: "Shred the raw chicken very finely before adding so it stays tender and easy for toddlers to chew; verify 165°F."
+            },
+            {
+                id: 11,
+                title: "Mild Malabar Fish & Potato Mash",
+                cuisine: "Indian",
+                diet: "Non-Vegetarian",
+                summary: "Creamy coconut-turmeric rice gently flaked with tender white fish or salmon and potato.",
+                usesSteamTray: false,
+                art: { bg1: "#E9B96E", bg2: "#F4D6A0", bowl: "#4A6B5D", base: "#F6DC9C", style: "malabar-fish" },
+                ingredients: [
+                    "¾ cup rice",
+                    "½ cup diced peeled potato",
+                    "3 oz boneless salmon or white fish fillet",
+                    "⅓ cup light coconut milk",
+                    "1 ¼ cups water",
+                    "Pinch of turmeric"
+                ],
+                instructions: "Cook rice, potato, coconut milk, and water first; lay the fish on top during the final 8 minutes of cooking and flake everything together gently with a silicone spoon.",
+                safetyNote: "Check the fish carefully for pin bones and use only a silicone or plastic spoon to flake inside the pot."
+            },
+
+            // --- Japanese Vegetarian (5) ---
+            {
+                id: 12,
+                title: "Sweet Corn & Edamame Takikomi Gohan",
+                cuisine: "Japanese",
+                diet: "Vegetarian",
+                summary: "Savory-sweet dashi rice studded with bright yellow corn kernels and green edamame.",
+                usesSteamTray: false,
+                art: { bg1: "#A8C69F", bg2: "#F7DC6F", bowl: "#3B564A", base: "#FAF7F0", style: "corn-edamame" },
+                ingredients: [
+                    "¾ cup Japanese short-grain rice (rinsed)",
+                    "⅓ cup sweet corn kernels",
+                    "¼ cup shelled edamame (halved for safety)",
+                    "1 tsp low-sodium soy sauce",
+                    "½ tsp mirin (or pinch of sugar)",
+                    "1 cup mild kombu dashi or water"
+                ],
+                instructions: "Stir liquid and seasonings into the rice, scatter corn and edamame on top without stirring, and press Cook.",
+                safetyNote: "Always halve or lightly mash shelled edamame for toddlers under 4 to prevent choking."
+            },
+            {
+                id: 13,
+                title: "Kabocha Squash & Tofu Rice",
+                cuisine: "Japanese",
+                diet: "Vegetarian",
+                summary: "Comforting short-grain rice topped with creamy kabocha squash and soft tofu cubes.",
+                usesSteamTray: false,
+                art: { bg1: "#E59866", bg2: "#F8C471", bowl: "#5D4E46", base: "#FAF6EE", style: "kabocha-tofu" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "⅓ cup peeled, small-diced kabocha squash",
+                    "⅓ cup cubed firm tofu",
+                    "1 tsp low-sodium soy sauce",
+                    "1 cup water or dashi"
+                ],
+                instructions: "Layer squash and tofu over the seasoned rice and water, then press Cook. Rest 10 minutes on Warm until the squash is creamy.",
+                safetyNote: "Peel the tough kabocha skin off completely and cut tofu into soft bite-sized cubes."
+            },
+            {
+                id: 14,
+                title: "Shiitake, Carrot & Hijiki-Style Mixed Rice",
+                cuisine: "Japanese",
+                diet: "Vegetarian",
+                summary: "Umami-rich Japanese mixed rice with finely minced mushrooms and sweet carrot.",
+                usesSteamTray: false,
+                art: { bg1: "#C3A68E", bg2: "#E8B48A", bowl: "#4E3E35", base: "#EFE5D6", style: "shiitake-carrot" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "2 finely minced shiitake mushroom caps",
+                    "¼ cup matchstick carrots",
+                    "1 tsp low-sodium soy sauce",
+                    "½ tsp toasted sesame oil",
+                    "1 cup dashi or water"
+                ],
+                instructions: "Combine rice, liquid, soy sauce, and veggies; press Cook. Drizzle sesame oil when fluffing on Warm.",
+                safetyNote: "Mince the shiitake mushroom caps finely so the texture stays soft and toddler-friendly."
+            },
+            {
+                id: 15,
+                title: "Silken Tofu & Spinach Okayu (Rice Porridge)",
+                cuisine: "Japanese",
+                diet: "Vegetarian",
+                summary: "Gentle, soothing Japanese rice porridge with silky tofu cubes and wilted spinach.",
+                usesSteamTray: false,
+                art: { bg1: "#9EC1A3", bg2: "#E8F1E8", bowl: "#4A6B5D", base: "#FCFBF7", style: "okayu" },
+                ingredients: [
+                    "½ cup short-grain rice",
+                    "2 ½ cups water or mild dashi",
+                    "⅓ cup cubed silken tofu",
+                    "¼ cup finely chopped baby spinach",
+                    "Few drops of soy sauce"
+                ],
+                instructions: "Simmer rice and water until soft (you may need to press Cook once and let it sit on Warm 15 minutes). Fold in tofu and spinach on Warm for 5 minutes.",
+                safetyNote: "Stick to ½ cup uncooked rice so the porridge stays below the pot rim and doesn't boil over."
+            },
+            {
+                id: 16,
+                title: "Sweet Potato (Satsumaimo) Gohan",
+                cuisine: "Japanese",
+                diet: "Vegetarian",
+                summary: "Naturally sweet autumn rice studded with soft Japanese sweet potato cubes.",
+                usesSteamTray: false,
+                art: { bg1: "#C38D9E", bg2: "#F6D58E", bowl: "#6D3B5B", base: "#FAF6EE", style: "satsumaimo" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "½ cup small-diced Japanese sweet potato (soaked 5 min and drained)",
+                    "Pinch of salt",
+                    "1 cup water",
+                    "Optional sprinkle of black sesame seeds after cooking"
+                ],
+                instructions: "Place sweet potato cubes on top of the rice and water and press Cook for a naturally sweet, lunchbox-friendly meal.",
+                safetyNote: "Dice the sweet potato small so every cube cooks evenly and stays soft for little teeth."
+            },
+
+            // --- Japanese Non-Vegetarian (6) ---
+            {
+                id: 17,
+                title: "Flaked Salmon & Edamame Rice (Sake Gohan)",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "A classic Japanese favorite with moist flaked salmon and mild dashi-seasoned rice.",
+                usesSteamTray: false,
+                art: { bg1: "#F19C85", bg2: "#A8C69F", bowl: "#3B564A", base: "#FAF6EE", style: "salmon-edamame" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "1 small skinless boneless salmon fillet (3–4 oz, checked for bones)",
+                    "¼ cup shelled halved edamame",
+                    "1 tsp low-sodium soy sauce",
+                    "1 cup water or dashi"
+                ],
+                instructions: "Place the whole salmon fillet on top of the rice, water, and soy sauce, then press Cook. Once done, remove any skin, flake the tender salmon into the rice with the silicone spatula, and fold in edamame.",
+                safetyNote: "Check the salmon carefully for pin bones and make sure the edamame are halved."
+            },
+            {
+                id: 18,
+                title: "Chicken & Egg Oyakodon-Style Rice",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "Savory-sweet chicken and onion rice topped with softly set egg custard.",
+                usesSteamTray: false,
+                art: { bg1: "#F5D061", bg2: "#E5B285", bowl: "#7A5236", base: "#F7DC88", style: "oyakodon" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "½ cup finely diced chicken thigh",
+                    "¼ cup thinly sliced onion",
+                    "1 tsp low-sodium soy sauce",
+                    "½ tsp sugar",
+                    "1 cup dashi or water",
+                    "1 beaten egg"
+                ],
+                instructions: "Cook the rice, chicken, onion, soy sauce, sugar, and dashi together. As soon as it switches to Warm, pour the beaten egg over the hot mixture, close the lid for 5 minutes to softly set the egg, and stir.",
+                safetyNote: "Ensure chicken reaches 165°F and the egg sets completely during the 5-minute covered rest on Warm."
+            },
+            {
+                id: 19,
+                title: "Mild Chicken Meatball (Tsukune) & Broccoli Rice",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "Tender ginger-scented mini chicken meatballs with steamed bright green broccoli.",
+                usesSteamTray: true,
+                art: { bg1: "#9EC1A3", bg2: "#DFB795", bowl: "#4A6B5D", base: "#FAF6EE", style: "tsukune-broccoli" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "5–6 mini meatballs made from ground chicken + 1 tsp grated ginger juice + 1 tsp cornstarch",
+                    "½ cup tiny broccoli florets",
+                    "1 cup chicken broth"
+                ],
+                instructions: "Nestle the raw mini meatballs into the rice and broth and press Cook. Add the tiny broccoli florets onto the pop-up steam tray during the last 6–7 minutes, then mix together.",
+                safetyNote: "Cut mini meatballs into bite-sized pieces and confirm the center reaches 165°F."
+            },
+            {
+                id: 20,
+                title: "Tuna, Sweet Corn & Mayo-Free Creamy Rice",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "Quick pantry-friendly rice folded with moist skipjack tuna and sweet corn.",
+                usesSteamTray: false,
+                art: { bg1: "#F4D06F", bg2: "#E6B89C", bowl: "#5B6D7A", base: "#FAF6EE", style: "tuna-corn" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "1 pouch/can (3 oz) low-sodium skipjack tuna in water (drained)",
+                    "⅓ cup sweet corn",
+                    "1 tsp low-sodium soy sauce",
+                    "1 cup water"
+                ],
+                instructions: "Cook rice, water, soy sauce, and corn together; fold in the flaked tuna on Warm for 3 minutes so it stays moist and doesn't dry out.",
+                safetyNote: "Use low-sodium tuna in water and flake well so there are no firm chunks."
+            },
+            {
+                id: 21,
+                title: "Steamed Chawanmushi (Savory Egg Custard) & Rice",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "Silky Japanese savory egg custard steamed gently right above warm rice.",
+                usesSteamTray: true,
+                art: { bg1: "#F7DC88", bg2: "#F2B59B", bowl: "#C86D51", base: "#FBE59C", style: "chawanmushi" },
+                ingredients: [
+                    "¾ cup short-grain rice + 1 cup water in the bottom pot",
+                    "1 egg (in a small heatproof bowl in the steam tray)",
+                    "½ cup mild dashi",
+                    "¼ tsp soy sauce",
+                    "2 small diced shrimp or chicken bits"
+                ],
+                instructions: "Cover the custard bowl loosely with foil so condensation doesn't drip in, place it in the steam tray above the rice, and press Cook.",
+                safetyNote: "Make sure shrimp/chicken inside the custard is cooked through and let the custard cool slightly before scooping."
+            },
+            {
+                id: 22,
+                title: "Mild Chicken & Kabocha Curry Rice",
+                cuisine: "Japanese",
+                diet: "Non-Vegetarian",
+                summary: "Glossy, mildly spiced Japanese curry rice with tender chicken, kabocha, and carrot.",
+                usesSteamTray: false,
+                art: { bg1: "#C98A4B", bg2: "#E8B676", bowl: "#6E4427", base: "#A8642E", style: "jp-curry" },
+                ingredients: [
+                    "¾ cup short-grain rice",
+                    "½ cup small-diced chicken breast",
+                    "⅓ cup diced kabocha or potato",
+                    "¼ cup diced carrot",
+                    "1 ½ cups water",
+                    "½ block mild Japanese curry roux (or ½ tsp mild curry powder + 1 tsp cornstarch)"
+                ],
+                instructions: "Cook rice, chicken, veggies, and water first. Once it clicks to Warm, stir in the grated mild curry block until melted and glossy.",
+                safetyNote: "Grate the mild curry roux finely so it melts smoothly on Warm without scratching the pot; verify chicken reaches 165°F."
+            }
+        ];
+
+        // State
+        let state = {
+            search: '',
+            cuisine: 'All',
+            diet: 'All',
+            activeRecipeId: null,
+            checkedItems: {}
+        };
+
+        // DOM Elements
+        const grid = document.getElementById('recipeGrid');
+        const emptyState = document.getElementById('emptyState');
+        const resultsCount = document.getElementById('resultsCount');
+        const searchInput = document.getElementById('searchInput');
+        const clearSearchBtn = document.getElementById('clearSearchBtn');
+        const resetFiltersBtn = document.getElementById('resetFiltersBtn');
+        const emptyResetBtn = document.getElementById('emptyResetBtn');
+        const cuisineBtns = document.querySelectorAll('.cuisine-btn');
+        const dietBtns = document.querySelectorAll('.diet-btn');
+        const toggleCareBtn = document.getElementById('toggleCareBtn');
+        const careBanner = document.getElementById('careBanner');
+
+        // Modals
+        const modal = document.getElementById('recipeModal');
+        const modalHeaderArt = document.getElementById('modalHeaderArt');
+        const modalBadges = document.getElementById('modalBadges');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalSummary = document.getElementById('modalSummary');
+        const modalSafetyText = document.getElementById('modalSafetyText');
+        const modalIngredients = document.getElementById('modalIngredients');
+        const modalInstructions = document.getElementById('modalInstructions');
+        const ingProgress = document.getElementById('ingProgress');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const modalDoneBtn = document.getElementById('modalDoneBtn');
+        const uncheckAllBtn = document.getElementById('uncheckAllBtn');
+
+        const installModal = document.getElementById('installModal');
+        const openInstallBtn = document.getElementById('openInstallBtn');
+        const closeInstallBtn = document.getElementById('closeInstallBtn');
+        const doneInstallBtn = document.getElementById('doneInstallBtn');
+        const downloadHtmlBtn = document.getElementById('downloadHtmlBtn');
+
+        // Rich, dish-specific vector SVG artwork generator (zero external image URLs)
+        function generateDishArt(recipe, isModal = false) {
+            const { bg1, bg2, bowl, base, style } = recipe.art;
+            const uid = `${recipe.id}-${isModal ? 'modal' : 'card'}`;
+
+            // Specific illustrated toppings per dish style
+            const toppingsMap = {
+                "khichdi": `
+                    <path d="M168 86 Q180 78 192 86" stroke="#E86F2C" stroke-width="4" stroke-linecap="round" fill="none"/>
+                    <path d="M206 94 Q218 86 230 94" stroke="#E86F2C" stroke-width="4" stroke-linecap="round" fill="none"/>
+                    <path d="M180 100 Q192 93 204 100" stroke="#E86F2C" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                    <ellipse cx="198" cy="84" rx="8" ry="4" fill="#5E8C61" transform="rotate(-15 198 84)"/>
+                    <ellipse cx="206" cy="86" rx="7" ry="3.5" fill="#74A57F" transform="rotate(20 206 86)"/>
+                `,
+                "sweet-potato-pea": `
+                    <rect x="166" y="82" width="14" height="12" rx="3" fill="#E67E3B"/>
+                    <rect x="208" y="80" width="14" height="12" rx="3" fill="#D96B27"/>
+                    <rect x="188" y="94" width="14" height="11" rx="3" fill="#E67E3B"/>
+                    <circle cx="186" cy="84" r="5" fill="#588B58"/>
+                    <circle cx="224" cy="94" r="5" fill="#6BA368"/>
+                    <circle cx="174" cy="98" r="4.5" fill="#588B58"/>
+                    <circle cx="204" cy="92" r="4.5" fill="#6BA368"/>
+                `,
+                "palak-paneer": `
+                    <path d="M162 90 Q176 76 190 90 Q176 98 162 90 Z" fill="#4A7C59"/>
+                    <path d="M205 84 Q220 72 234 86 Q218 96 205 84 Z" fill="#3B6949"/>
+                    <rect x="184" y="82" width="13" height="11" rx="2.5" fill="#FFFDF9" stroke="#E5DEC9"/>
+                    <rect x="202" y="93" width="13" height="11" rx="2.5" fill="#FFFDF9" stroke="#E5DEC9"/>
+                    <rect x="176" y="96" width="12" height="10" rx="2.5" fill="#FFFDF9" stroke="#E5DEC9"/>
+                `,
+                "beetroot": `
+                    <path d="M168 88 Q182 80 196 88" stroke="#9B2C4D" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                    <path d="M204 94 Q218 86 232 94" stroke="#9B2C4D" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                    <circle cx="198" cy="86" r="11" fill="#FFFDF9" opacity="0.85"/>
+                    <ellipse cx="198" cy="86" rx="6" ry="3" fill="#5E8C61"/>
+                `,
+                "tomato-oats": `
+                    <circle cx="178" cy="88" r="8" fill="#D9534F"/>
+                    <circle cx="216" cy="86" r="8" fill="#E0665E"/>
+                    <circle cx="196" cy="96" r="7" fill="#D9534F"/>
+                    <circle cx="198" cy="82" r="4" fill="#5E8C61"/>
+                `,
+                "pumpkin-daliya": `
+                    <rect x="168" y="84" width="15" height="12" rx="3" fill="#D97228"/>
+                    <rect x="206" y="82" width="15" height="12" rx="3" fill="#E68A3E"/>
+                    <rect x="188" y="94" width="14" height="11" rx="3" fill="#D97228"/>
+                    <circle cx="194" cy="84" r="3" fill="#B84A39"/>
+                    <circle cx="212" cy="97" r="3" fill="#B84A39"/>
+                `,
+                "keema-pea": `
+                    <circle cx="176" cy="86" r="6" fill="#9E6B4B"/>
+                    <circle cx="192" cy="82" r="6.5" fill="#8C583A"/>
+                    <circle cx="214" cy="88" r="6" fill="#9E6B4B"/>
+                    <circle cx="186" cy="96" r="6" fill="#8C583A"/>
+                    <circle cx="204" cy="94" r="4.5" fill="#5E8C61"/>
+                    <circle cx="168" cy="95" r="4.5" fill="#6BA368"/>
+                    <circle cx="224" cy="95" r="4.5" fill="#5E8C61"/>
+                `,
+                "turmeric-cod": `
+                    <path d="M174 84 C186 76, 214 76, 224 86 C218 98, 182 98, 174 84 Z" fill="#FFFDF8" stroke="#E5D5B5" stroke-width="1.5"/>
+                    <path d="M186 81 L194 93 M198 80 L206 93 M209 82 L215 91" stroke="#E8C872" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="198" cy="79" rx="6" ry="3" fill="#5E8C61"/>
+                `,
+                "egg-bhurji": `
+                    <ellipse cx="198" cy="87" rx="34" ry="15" fill="#F6C84C"/>
+                    <circle cx="184" cy="86" r="4" fill="#D9534F"/>
+                    <circle cx="210" cy="89" r="4" fill="#D9534F"/>
+                    <circle cx="197" cy="83" r="3.5" fill="#5E8C61"/>
+                `,
+                "chicken-dal": `
+                    <path d="M172 86 Q188 80 202 87" stroke="#F7EFE2" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+                    <path d="M192 94 Q210 88 224 95" stroke="#F7EFE2" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+                    <path d="M174 96 Q186 91 196 97" stroke="#E67E3B" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                `,
+                "malabar-fish": `
+                    <rect x="172" y="84" width="14" height="11" rx="3" fill="#F6E3BA" stroke="#DFC58E"/>
+                    <rect x="208" y="88" width="14" height="11" rx="3" fill="#F6E3BA" stroke="#DFC58E"/>
+                    <ellipse cx="196" cy="86" rx="15" ry="8" fill="#F4A28C"/>
+                    <ellipse cx="196" cy="97" rx="12" ry="6" fill="#F4A28C"/>
+                `,
+                "corn-edamame": `
+                    <circle cx="176" cy="85" r="4.5" fill="#F4C430"/>
+                    <circle cx="198" cy="81" r="4.5" fill="#F4C430"/>
+                    <circle cx="218" cy="87" r="4.5" fill="#F4C430"/>
+                    <circle cx="188" cy="95" r="4.5" fill="#F4C430"/>
+                    <ellipse cx="186" cy="85" rx="6" ry="4" fill="#6BA368" transform="rotate(-20 186 85)"/>
+                    <ellipse cx="208" cy="85" rx="6" ry="4" fill="#588B58" transform="rotate(15 208 85)"/>
+                    <ellipse cx="204" cy="96" rx="6" ry="4" fill="#6BA368" transform="rotate(-10 204 96)"/>
+                `,
+                "kabocha-tofu": `
+                    <path d="M168 92 L182 78 L194 92 Z" fill="#E67E3B" stroke="#4A6B5D" stroke-width="2"/>
+                    <path d="M204 94 L218 80 L230 94 Z" fill="#E67E3B" stroke="#4A6B5D" stroke-width="2"/>
+                    <rect x="190" y="82" width="14" height="12" rx="2" fill="#FFFDF9" stroke="#E2D9C8"/>
+                    <rect x="182" y="94" width="13" height="11" rx="2" fill="#FFFDF9" stroke="#E2D9C8"/>
+                `,
+                "shiitake-carrot": `
+                    <path d="M172 86 C172 78, 190 78, 190 86 Z" fill="#6E4E3A"/>
+                    <path d="M206 88 C206 80, 224 80, 224 88 Z" fill="#6E4E3A"/>
+                    <path d="M188 92 L204 86" stroke="#E67E3B" stroke-width="3.5" stroke-linecap="round"/>
+                    <path d="M178 97 L194 94" stroke="#E67E3B" stroke-width="3.5" stroke-linecap="round"/>
+                `,
+                "okayu": `
+                    <rect x="176" y="82" width="14" height="12" rx="2.5" fill="#FFFFFF" stroke="#E6E1D6"/>
+                    <rect x="204" y="84" width="14" height="12" rx="2.5" fill="#FFFFFF" stroke="#E6E1D6"/>
+                    <rect x="190" y="93" width="14" height="11" rx="2.5" fill="#FFFFFF" stroke="#E6E1D6"/>
+                    <path d="M188 86 Q198 76 208 86 Q198 92 188 86 Z" fill="#5E8C61"/>
+                `,
+                "satsumaimo": `
+                    <rect x="172" y="82" width="15" height="12" rx="3" fill="#F6D56E" stroke="#8E4A6B" stroke-width="1.5"/>
+                    <rect x="206" y="82" width="15" height="12" rx="3" fill="#F6D56E" stroke="#8E4A6B" stroke-width="1.5"/>
+                    <rect x="188" y="93" width="15" height="12" rx="3" fill="#F6D56E" stroke="#8E4A6B" stroke-width="1.5"/>
+                    <circle cx="198" cy="85" r="1.5" fill="#2C2621"/>
+                    <circle cx="202" cy="88" r="1.5" fill="#2C2621"/>
+                `,
+                "salmon-edamame": `
+                    <path d="M172 86 C184 76, 214 76, 224 88 C214 98, 184 98, 172 86 Z" fill="#F08068"/>
+                    <path d="M184 80 L192 94 M196 79 L204 94 M208 81 L214 92" stroke="#FAD2C8" stroke-width="2" stroke-linecap="round"/>
+                    <ellipse cx="176" cy="96" rx="6" ry="4" fill="#6BA368"/>
+                    <ellipse cx="220" cy="96" rx="6" ry="4" fill="#588B58"/>
+                `,
+                "oyakodon": `
+                    <ellipse cx="200" cy="89" rx="44" ry="18" fill="#F7D560" opacity="0.9"/>
+                    <rect x="180" y="82" width="14" height="10" rx="3" fill="#C48F65"/>
+                    <rect x="206" y="85" width="14" height="10" rx="3" fill="#C48F65"/>
+                    <ellipse cx="198" cy="84" rx="7" ry="3.5" fill="#5E8C61"/>
+                `,
+                "tsukune-broccoli": `
+                    <circle cx="182" cy="86" r="9" fill="#B87B56"/>
+                    <circle cx="212" cy="86" r="9" fill="#A66A46"/>
+                    <circle cx="197" cy="96" r="9" fill="#B87B56"/>
+                    <circle cx="197" cy="82" r="7" fill="#4A7C59"/>
+                    <circle cx="174" cy="96" r="6.5" fill="#5E8C61"/>
+                    <circle cx="220" cy="96" r="6.5" fill="#4A7C59"/>
+                `,
+                "tuna-corn": `
+                    <ellipse cx="198" cy="86" rx="22" ry="10" fill="#E6B89C"/>
+                    <circle cx="174" cy="88" r="4.5" fill="#F4C430"/>
+                    <circle cx="222" cy="88" r="4.5" fill="#F4C430"/>
+                    <circle cx="186" cy="97" r="4.5" fill="#F4C430"/>
+                    <circle cx="210" cy="97" r="4.5" fill="#F4C430"/>
+                `,
+                "chawanmushi": `
+                    <ellipse cx="200" cy="89" rx="54" ry="22" fill="#FBE59C"/>
+                    <path d="M188 86 C192 80, 204 80, 206 88 C202 92, 194 92, 192 88" fill="#F08068"/>
+                    <ellipse cx="212" cy="86" rx="6" ry="3" fill="#5E8C61" transform="rotate(-20 212 86)"/>
+                `,
+                "jp-curry": `
+                    <path d="M152 88 C176 74, 224 74, 248 88 C236 108, 164 108, 152 88 Z" fill="#9C5A2C"/>
+                    <rect x="176" y="84" width="13" height="10" rx="2.5" fill="#F2C57C"/>
+                    <rect x="206" y="84" width="13" height="10" rx="2.5" fill="#E67E3B"/>
+                    <rect x="192" y="93" width="13" height="10" rx="2.5" fill="#F7EFE2"/>
+                `
+            };
+
+            const steamBadge = recipe.usesSteamTray
+                ? `<g transform="translate(${isModal ? 20 : 14}, ${isModal ? 16 : 12})">
+                    <rect x="0" y="0" width="96" height="24" rx="12" fill="rgba(255,255,255,0.95)"/>
+                    <text x="48" y="16" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#3B564A">Steam Tray</text>
+                   </g>`
+                : '';
+
+            return `
+                <svg viewBox="0 0 400 180" class="w-full h-full block" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${recipe.title} illustration">
+                    <defs>
+                        <linearGradient id="grad-${uid}" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="${bg1}" stop-opacity="0.32"/>
+                            <stop offset="100%" stop-color="${bg2}" stop-opacity="0.48"/>
+                        </linearGradient>
+                    </defs>
+                    <rect width="400" height="180" fill="url(#grad-${uid})"/>
+                    <!-- Soft decorative background accents -->
+                    <circle cx="345" cy="28" r="64" fill="${bg1}" opacity="0.22"/>
+                    <circle cx="48" cy="156" r="54" fill="${bg2}" opacity="0.25"/>
+                    <!-- Rising gentle steam -->
+                    <path d="M174 42 Q179 30 174 20" stroke="${bowl}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.45"/>
+                    <path d="M200 36 Q206 23 200 12" stroke="${bowl}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+                    <path d="M226 42 Q231 30 226 20" stroke="${bowl}" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.45"/>
+                    <!-- Table shadow -->
+                    <ellipse cx="200" cy="150" rx="88" ry="12" fill="#2C2621" opacity="0.12"/>
+                    <!-- Ceramic bowl body -->
+                    <path d="M116 90 C116 142, 152 152, 200 152 C248 152, 284 142, 284 90 Z" fill="${bowl}"/>
+                    <path d="M126 116 C148 126, 252 126, 274 116" stroke="#FFFFFF" stroke-width="2.5" fill="none" opacity="0.35"/>
+                    <!-- Bowl rim & rice base -->
+                    <ellipse cx="200" cy="90" rx="84" ry="37" fill="#FFFFFF" stroke="#E5DDD3" stroke-width="2"/>
+                    <ellipse cx="200" cy="90" rx="75" ry="31" fill="${base}"/>
+                    <!-- Dish-specific illustrated toppings -->
+                    ${toppingsMap[style] || ''}
+                    <!-- Wooden/Silicone toddler spoon -->
+                    <rect x="264" y="42" width="10" height="44" rx="5" transform="rotate(28 269 64)" fill="#D8C3A5" stroke="#B69F80" stroke-width="1.5"/>
+                    ${steamBadge}
+                </svg>
+            `;
+        }
+
+        // Filter recipes
+        function getFilteredRecipes() {
+            const q = state.search.trim().toLowerCase();
+            return recipes.filter(r => {
+                const matchCuisine = state.cuisine === 'All' || r.cuisine === state.cuisine;
+                const matchDiet = state.diet === 'All' || r.diet === state.diet;
+                const matchSearch = !q ||
+                    r.title.toLowerCase().includes(q) ||
+                    r.summary.toLowerCase().includes(q) ||
+                    r.ingredients.some(i => i.toLowerCase().includes(q));
+                return matchCuisine && matchDiet && matchSearch;
+            });
+        }
+
+        // Render card grid
+        function renderGrid() {
+            const filtered = getFilteredRecipes();
+            resultsCount.textContent = `Showing ${filtered.length} of ${recipes.length} recipes`;
+
+            const hasActiveFilters = state.search.trim() !== '' || state.cuisine !== 'All' || state.diet !== 'All';
+            resetFiltersBtn.classList.toggle('hidden', !hasActiveFilters);
+            clearSearchBtn.classList.toggle('hidden', state.search === '');
+
+            if (filtered.length === 0) {
+                grid.classList.add('hidden');
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            grid.classList.remove('hidden');
+            emptyState.classList.add('hidden');
+
+            grid.innerHTML = filtered.map(recipe => {
+                const dietClass = recipe.diet === 'Vegetarian'
+                    ? 'bg-sage-100 text-sage-700'
+                    : 'bg-terracotta-100 text-terracotta-600';
+                const cuisineClass = recipe.cuisine === 'Indian'
+                    ? 'bg-amber-100 text-amber-800'
+                    : 'bg-stone-100 text-stone-700';
+
+                return `
+                    <article onclick="openRecipe(${recipe.id})"
+                        class="group cursor-pointer bg-white rounded-2xl border border-stone-200/80 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-200 overflow-hidden flex flex-col">
+                        <div class="h-44 w-full overflow-hidden bg-cream relative">
+                            ${generateDishArt(recipe, false)}
+                        </div>
+                        <div class="p-4 sm:p-5 flex-1 flex flex-col">
+                            <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${cuisineClass}">${recipe.cuisine}</span>
+                                <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${dietClass}">${recipe.diet === 'Vegetarian' ? 'Vegetarian' : 'Non-Veg'}</span>
+                            </div>
+                            <h2 class="font-serif text-lg font-bold text-warmDark group-hover:text-sage-700 transition-colors leading-snug mb-1.5">
+                                ${recipe.title}
+                            </h2>
+                            <p class="text-sm text-warmMuted line-clamp-2 flex-1">
+                                ${recipe.summary}
+                            </p>
+                            <div class="mt-4 pt-3 border-t border-stone-100 flex items-center justify-between text-xs font-semibold text-sage-700">
+                                <span>${recipe.ingredients.length} ingredients</span>
+                                <span class="inline-flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
+                                    View recipe
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                                    </svg>
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        // Open recipe detail modal
+        function openRecipe(id) {
+            const recipe = recipes.find(r => r.id === id);
+            if (!recipe) return;
+
+            state.activeRecipeId = id;
+            if (!state.checkedItems[id]) {
+                state.checkedItems[id] = new Set();
+            }
+
+            modalHeaderArt.querySelector('svg')?.remove();
+            modalHeaderArt.insertAdjacentHTML('afterbegin', generateDishArt(recipe, true));
+
+            const dietClass = recipe.diet === 'Vegetarian'
+                ? 'bg-sage-100 text-sage-700'
+                : 'bg-terracotta-100 text-terracotta-600';
+            const cuisineClass = recipe.cuisine === 'Indian'
+                ? 'bg-amber-100 text-amber-800'
+                : 'bg-stone-100 text-stone-700';
+
+            modalBadges.innerHTML = `
+                <span class="px-3 py-1 rounded-full text-xs font-semibold shadow-sm ${cuisineClass}">${recipe.cuisine}</span>
+                <span class="px-3 py-1 rounded-full text-xs font-semibold shadow-sm ${dietClass}">${recipe.diet}</span>
+                ${recipe.usesSteamTray ? '<span class="px-3 py-1 rounded-full text-xs font-semibold shadow-sm bg-white text-sage-700">Uses Steam Tray</span>' : ''}
+            `;
+
+            modalTitle.textContent = recipe.title;
+            modalSummary.textContent = recipe.summary;
+            modalSafetyText.textContent = recipe.safetyNote;
+            modalInstructions.textContent = recipe.instructions;
+
+            renderModalIngredients(recipe);
+
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function renderModalIngredients(recipe) {
+            const checkedSet = state.checkedItems[recipe.id] || new Set();
+            ingProgress.textContent = `${checkedSet.size} / ${recipe.ingredients.length} checked`;
+
+            modalIngredients.innerHTML = recipe.ingredients.map((ing, idx) => {
+                const isChecked = checkedSet.has(idx);
+                return `
+                    <li>
+                        <label class="flex items-start gap-3 p-2.5 rounded-xl hover:bg-cream cursor-pointer transition select-none border border-transparent hover:border-stone-200/60">
+                            <input type="checkbox" ${isChecked ? 'checked' : ''} onchange="toggleIngredient(${recipe.id}, ${idx})"
+                                class="ing-checkbox mt-0.5 w-4 h-4 rounded border-stone-300 text-sage-600 focus:ring-sage-600/30 shrink-0">
+                            <span class="text-sm text-warmDark leading-snug transition-colors">${ing}</span>
+                        </label>
+                    </li>
+                `;
+            }).join('');
+        }
+
+        function toggleIngredient(recipeId, idx) {
+            if (!state.checkedItems[recipeId]) state.checkedItems[recipeId] = new Set();
+            const set = state.checkedItems[recipeId];
+            if (set.has(idx)) set.delete(idx);
+            else set.add(idx);
+
+            const recipe = recipes.find(r => r.id === recipeId);
+            if (recipe) {
+                ingProgress.textContent = `${set.size} / ${recipe.ingredients.length} checked`;
+            }
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+            state.activeRecipeId = null;
+        }
+
+        function updatePillStyles(buttons, activeValue, attr) {
+            buttons.forEach(btn => {
+                const isActive = btn.getAttribute(attr) === activeValue;
+                if (isActive) {
+                    btn.classList.add('bg-white', 'text-warmDark', 'shadow-sm', 'font-semibold');
+                    btn.classList.remove('text-warmMuted', 'font-medium');
+                } else {
+                    btn.classList.remove('bg-white', 'text-warmDark', 'shadow-sm', 'font-semibold');
+                    btn.classList.add('text-warmMuted', 'font-medium');
+                }
+            });
+        }
+
+        function resetAllFilters() {
+            state.search = '';
+            state.cuisine = 'All';
+            state.diet = 'All';
+            searchInput.value = '';
+            updatePillStyles(cuisineBtns, 'All', 'data-cuisine');
+            updatePillStyles(dietBtns, 'All', 'data-diet');
+            renderGrid();
+        }
+
+        // Event Listeners
+        searchInput.addEventListener('input', (e) => {
+            state.search = e.target.value;
+            renderGrid();
+        });
+
+        clearSearchBtn.addEventListener('click', () => {
+            state.search = '';
+            searchInput.value = '';
+            searchInput.focus();
+            renderGrid();
+        });
+
+        cuisineBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                state.cuisine = btn.getAttribute('data-cuisine');
+                updatePillStyles(cuisineBtns, state.cuisine, 'data-cuisine');
+                renderGrid();
+            });
+        });
+
+        dietBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                state.diet = btn.getAttribute('data-diet');
+                updatePillStyles(dietBtns, state.diet, 'data-diet');
+                renderGrid();
+            });
+        });
+
+        resetFiltersBtn.addEventListener('click', resetAllFilters);
+        emptyResetBtn.addEventListener('click', resetAllFilters);
+
+        toggleCareBtn.addEventListener('click', () => {
+            careBanner.classList.toggle('hidden');
+        });
+
+        closeModalBtn.addEventListener('click', closeModal);
+        modalDoneBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Install Guide Modal Events
+        openInstallBtn.addEventListener('click', () => {
+            installModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        });
+        function closeInstallModal() {
+            installModal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+        closeInstallBtn.addEventListener('click', closeInstallModal);
+        doneInstallBtn.addEventListener('click', closeInstallModal);
+        installModal.addEventListener('click', (e) => {
+            if (e.target === installModal) closeInstallModal();
+        });
+
+        // Download self-contained standalone HTML file
+        downloadHtmlBtn.addEventListener('click', () => {
+            const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+            const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'toddler-rice-cooker-recipes.html';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                if (!modal.classList.contains('hidden')) closeModal();
+                if (!installModal.classList.contains('hidden')) closeInstallModal();
+            }
+        });
+
+        uncheckAllBtn.addEventListener('click', () => {
+            if (state.activeRecipeId !== null) {
+                state.checkedItems[state.activeRecipeId] = new Set();
+                const recipe = recipes.find(r => r.id === state.activeRecipeId);
+                if (recipe) renderModalIngredients(recipe);
+            }
+        });
+
+        // PWA Setup: Dynamic Web App Manifest + Inline Service Worker
+        (function initPWA() {
+            try {
+                const iconSvg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="112" fill="#4A6B5D"/><circle cx="256" cy="256" r="180" fill="#FAF7F2"/><path d="M120 250 C120 352, 182 380, 256 380 C330 380, 392 352, 392 250 Z" fill="#C86D51"/><ellipse cx="256" cy="250" rx="136" ry="56" fill="#FFFFFF" stroke="#E6DDD0" stroke-width="8"/><circle cx="222" cy="244" r="16" fill="#E9B949"/><circle cx="272" cy="238" r="14" fill="#5E8C61"/><circle cx="250" cy="260" r="14" fill="#E07A5F"/></svg>`;
+                const iconDataUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(iconSvg);
+
+                const manifestObj = {
+                    name: "Toddler One-Pot Rice Cooker Recipes",
+                    short_name: "Toddler Bowls",
+                    description: "22 toddler-friendly Indian & Japanese recipes for the Aroma ARC-802CUBL 4-cup rice cooker.",
+                    start_url: ".",
+                    display: "standalone",
+                    background_color: "#FAF7F2",
+                    theme_color: "#4A6B5D",
+                    icons: [
+                        { src: iconDataUrl, sizes: "192x192", type: "image/svg+xml", purpose: "any maskable" },
+                        { src: iconDataUrl, sizes: "512x512", type: "image/svg+xml", purpose: "any maskable" }
+                    ]
+                };
+
+                const manifestBlob = new Blob([JSON.stringify(manifestObj)], { type: 'application/manifest+json' });
+                const manifestUrl = URL.createObjectURL(manifestBlob);
+                const link = document.createElement('link');
+                link.rel = 'manifest';
+                link.href = manifestUrl;
+                document.head.appendChild(link);
+
+                // Register inline Service Worker when served over HTTPS or localhost
+                if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+                    const swCode = `
+                        const CACHE_NAME = 'toddler-bowls-v1';
+                        self.addEventListener('install', (e) => {
+                            self.skipWaiting();
+                            e.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(['./'])));
+                        });
+                        self.addEventListener('activate', (e) => {
+                            e.waitUntil(self.clients.claim());
+                        });
+                        self.addEventListener('fetch', (e) => {
+                            if (e.request.method !== 'GET') return;
+                            e.respondWith(
+                                caches.match(e.request).then((cached) => {
+                                    const networked = fetch(e.request).then((res) => {
+                                        if (res && res.status === 200) {
+                                            const clone = res.clone();
+                                            caches.open(CACHE_NAME).then((cache) => cache.put(e.request, clone));
+                                        }
+                                        return res;
+                                    }).catch(() => cached);
+                                    return cached || networked;
+                                })
+                            );
+                        });
+                    `;
+                    const swBlob = new Blob([swCode], { type: 'application/javascript' });
+                    const swUrl = URL.createObjectURL(swBlob);
+                    navigator.serviceWorker.register(swUrl).catch(() => {});
+                }
+            } catch (err) {
+                console.warn('PWA setup skipped in restricted context:', err);
+            }
+        })();
+
+        // Initial render
+        renderGrid();
+    </script>
+</body>
+</html>
